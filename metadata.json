@@ -1,0 +1,6 @@
+{
+  "name": "Stadium Tycoon",
+  "description": "Simulador 3D de construcción, gestión y administración de estadios de fútbol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
