@@ -29,8 +29,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Build standalone HTML & web bundle
-        run: npm run build:html
+      - name: Build web application
+        run: npm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
